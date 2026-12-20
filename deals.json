@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T03:59:47.109928Z",
+  "updated": "2026-12-20T11:45:30.572304Z",
   "currency": "eur",
   "deals": [
     {
@@ -38,13 +38,13 @@
     {
       "origin": "ALC",
       "destination": "VCE",
-      "price": 30,
+      "price": 32,
       "airline": "FR",
       "departure": "2027-01-17",
       "return": "2027-01-19",
       "days": 2,
       "transfers": 0,
-      "link": "https://www.aviasales.com/search/ALC1701VCE19011?t=W418001710001800179100000135ALCTSF18003402001800348600000140VCEALC_ccdd8a8cf21415243266c3982590a0fa_2666&search_date=19122026&expected_price_uuid=01a28d5c-8eaf-8031-6986-b995907e68e8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EvQVthTb8ohterlN7YJxtg&expected_price_source=share&expected_price_currency=eur&expected_price=30"
+      "link": "https://www.aviasales.com/search/ALC1701VCE19011?t=W418001710001800179100000135ALCTSF18003402001800348600000140VCEALC_ccdd8a8cf21415243266c3982590a0fa_2811&search_date=20122026&expected_price_uuid=01a29314-7804-8030-2429-222fcaffeaf5&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EvQVthTb8ohterlN7YJxtg&expected_price_source=share&expected_price_currency=eur&expected_price=32"
     },
     {
       "origin": "ALC",
@@ -70,6 +70,17 @@
     },
     {
       "origin": "ALC",
+      "destination": "RAK",
+      "price": 33,
+      "airline": "FR",
+      "departure": "2027-02-20",
+      "return": "2027-02-27",
+      "days": 7,
+      "transfers": 0,
+      "link": "https://www.aviasales.com/search/ALC2002RAK27021?t=FR18031551001803158400000115ALCRAK18037647001803774900000110RAKALC_f6aec890b034676198afc6e662c5ca42_2972&search_date=20122026&expected_price_uuid=01a29300-469a-8031-26dc-b8460fb5ddd2&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1XhvyMX3-U9o6QXxynwkpg&expected_price_source=share&expected_price_currency=eur&expected_price=33"
+    },
+    {
+      "origin": "ALC",
       "destination": "VCE",
       "price": 34,
       "airline": "FR",
@@ -89,17 +100,6 @@
       "days": 3,
       "transfers": 0,
       "link": "https://www.aviasales.com/search/ALC1502TTU18021?t=FR18026952001802696100000075ALCTTU18029613001802969100000070TTUALC_d07255ab4f2c713606901000d2ae783e_3140&search_date=18122026&expected_price_uuid=01a28962-90f4-8030-ec1e-4a37b32cf385&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=htazfKb4QmKB58uRg3Q45A&expected_price_source=share&expected_price_currency=eur&expected_price=35"
-    },
-    {
-      "origin": "ALC",
-      "destination": "RAK",
-      "price": 35,
-      "airline": "FR",
-      "departure": "2027-02-20",
-      "return": "2027-02-27",
-      "days": 7,
-      "transfers": 0,
-      "link": "https://www.aviasales.com/search/ALC2002RAK27021?t=FR18031551001803158400000115ALCRAK18037647001803774900000110RAKALC_f6aec890b034676198afc6e662c5ca42_3178&search_date=17122026&expected_price_uuid=01a2833f-1ea2-8030-22a7-4be5ff818c65&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1XhvyMX3-U9o6QXxynwkpg&expected_price_source=share&expected_price_currency=eur&expected_price=35"
     },
     {
       "origin": "ALC",
@@ -133,17 +133,6 @@
       "days": 5,
       "transfers": 0,
       "link": "https://www.aviasales.com/search/ALC0602RAK11021?t=FR18019455001801948800000115ALCRAK18023553001802365500000110RAKALC_8e08f11d0a958827d0a70d8983c82b42_3226&search_date=19122026&expected_price_uuid=01a28ed3-c662-8030-eef3-341abd50a411&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3fGC6C0nBZOJBZfcrOUeYg&expected_price_source=share&expected_price_currency=eur&expected_price=36"
-    },
-    {
-      "origin": "ALC",
-      "destination": "MAN",
-      "price": 37,
-      "airline": "FR",
-      "departure": "2027-02-26",
-      "return": "2027-02-28",
-      "days": 2,
-      "transfers": 0,
-      "link": "https://www.aviasales.com/search/ALC2602MAN28021?t=FR18036828001803689400000170ALCMAN18037974001803811200000170MANALC_3c52620626230ae2eb9443f6999c545b_3286&search_date=20122026&expected_price_uuid=01a29115-5ca6-8030-e2d8-50083b08a938&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=otVYwPbsvvhFPzmAPCiFmA&expected_price_source=share&expected_price_currency=eur&expected_price=37"
     },
     {
       "origin": "ALC",
@@ -213,6 +202,17 @@
     },
     {
       "origin": "ALC",
+      "destination": "MAN",
+      "price": 39,
+      "airline": "FR",
+      "departure": "2027-02-26",
+      "return": "2027-02-28",
+      "days": 2,
+      "transfers": 0,
+      "link": "https://www.aviasales.com/search/ALC2602MAN28021?t=FR18036828001803689400000170ALCMAN18037974001803811200000170MANALC_3c52620626230ae2eb9443f6999c545b_3475&search_date=20122026&expected_price_uuid=01a2930c-e782-8031-23cb-0cc9cd398121&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=otVYwPbsvvhFPzmAPCiFmA&expected_price_source=share&expected_price_currency=eur&expected_price=39"
+    },
+    {
+      "origin": "ALC",
       "destination": "ROM",
       "price": 41,
       "airline": "W4",
@@ -221,17 +221,6 @@
       "days": 4,
       "transfers": 0,
       "link": "https://www.aviasales.com/search/ALC1201ROM16011?t=FR17997693001799776800000125ALCFCO18001119001800119700000130FCOALC_8c06c920c9d58c250b97aa476d1667db_3586&search_date=18122026&expected_price_uuid=01a28b10-73cb-8030-e717-b124dca6440d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cqzuikVw8DYGKWXeLfN-jg&expected_price_source=share&expected_price_currency=eur&expected_price=41"
-    },
-    {
-      "origin": "ALC",
-      "destination": "BTS",
-      "price": 42,
-      "airline": "W6",
-      "departure": "2027-01-22",
-      "return": "2027-01-25",
-      "days": 3,
-      "transfers": 0,
-      "link": "https://www.aviasales.com/search/ALC2201BTS25011?t=W618006102001800621000000180ALCBTS18008556001800866700000185BTSALC_b48a854765680c0316688a9509ed9ce4_3716&search_date=19122026&expected_price_uuid=01a28e02-6edd-8030-68d8-8ac1dc461f41&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=FmjJwReh8D5heNwCHC6boA&expected_price_source=share&expected_price_currency=eur&expected_price=42"
     },
     {
       "origin": "ALC",
@@ -290,6 +279,17 @@
     },
     {
       "origin": "ALC",
+      "destination": "BTS",
+      "price": 45,
+      "airline": "W6",
+      "departure": "2027-01-22",
+      "return": "2027-01-25",
+      "days": 3,
+      "transfers": 0,
+      "link": "https://www.aviasales.com/search/ALC2201BTS25011?t=W618006102001800621000000180ALCBTS18008556001800866700000185BTSALC_b48a854765680c0316688a9509ed9ce4_4004&search_date=20122026&expected_price_uuid=01a29314-e78c-8030-e6a3-d32c616c5120&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=FmjJwReh8D5heNwCHC6boA&expected_price_source=share&expected_price_currency=eur&expected_price=45"
+    },
+    {
+      "origin": "ALC",
       "destination": "SVQ",
       "price": 46,
       "airline": "FR",
@@ -331,17 +331,6 @@
       "days": 1,
       "transfers": 0,
       "link": "https://www.aviasales.com/search/ALC0802OVD09021?t=V718020937001802099700000100ALCOVD18021954001802200800000090OVDALC_a82ffc1f1314991b6e294b4b5e517b24_4111&search_date=15122026&expected_price_uuid=01a27bae-6940-8030-e9a6-21a8b5a46a8d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=U8vwuH2evZ-wl4eDau_9xA&expected_price_source=share&expected_price_currency=eur&expected_price=46"
-    },
-    {
-      "origin": "ALC",
-      "destination": "LON",
-      "price": 47,
-      "airline": "FR",
-      "departure": "2027-01-20",
-      "return": "2027-01-23",
-      "days": 3,
-      "transfers": 0,
-      "link": "https://www.aviasales.com/search/ALC2001LON23011?t=FR18004827001800488700000160ALCSTN18007263001800739200000155STNALC_e37011aaece3ba10b96f836de0411c68_4174&search_date=19122026&expected_price_uuid=01a2907a-9303-8030-e17b-f0bcd4ec8c7d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7qQvwGp188NtE_dOUjAw2g&expected_price_source=share&expected_price_currency=eur&expected_price=47"
     },
     {
       "origin": "ALC",
@@ -396,7 +385,7 @@
       "return": "2027-02-08",
       "days": 2,
       "transfers": 0,
-      "link": "https://www.aviasales.com/search/ALC0602ROM08021?t=W418019293001801936800000125ALCFCO18020910001802099400000140FCOALC_bb3693a2164b3400eccae1f7dfc781b9_4174&search_date=19122026&expected_price_uuid=01a2901f-7d29-8030-68bd-f5d62f7c9f3e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Q0il1PPvMu_zxHdzJJzlEw&expected_price_source=share&expected_price_currency=eur&expected_price=47"
+      "link": "https://www.aviasales.com/search/ALC0602ROM08021?t=W418019293001801936800000125ALCFCO18020910001802099400000140FCOALC_bb3693a2164b3400eccae1f7dfc781b9_4188&search_date=20122026&expected_price_uuid=01a292b5-4e77-8030-e2a0-20ea1a620e36&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Q0il1PPvMu_zxHdzJJzlEw&expected_price_source=share&expected_price_currency=eur&expected_price=47"
     },
     {
       "origin": "ALC",
@@ -419,6 +408,17 @@
       "days": 5,
       "transfers": 0,
       "link": "https://www.aviasales.com/search/ALC1601BCN21011?t=VY18001290001800133200000070ALCBCN18005124001800516600000070BCNALC_d80cb1b76ea969be6ca38d5047b2601e_4271&search_date=16122026&expected_price_uuid=01a27f02-6ccd-8030-af20-2e14d27946ec&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qrzQ5s8ZdYH2ssTU1OdxdQ&expected_price_source=share&expected_price_currency=eur&expected_price=48"
+    },
+    {
+      "origin": "ALC",
+      "destination": "LON",
+      "price": 48,
+      "airline": "FR",
+      "departure": "2027-01-20",
+      "return": "2027-01-23",
+      "days": 3,
+      "transfers": 0,
+      "link": "https://www.aviasales.com/search/ALC2001LON23011?t=FR18004827001800488700000160ALCSTN18007263001800739200000155STNALC_e37011aaece3ba10b96f836de0411c68_4277&search_date=20122026&expected_price_uuid=01a29311-9b75-8030-ef71-1fc1c5e2a2d6&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7qQvwGp188NtE_dOUjAw2g&expected_price_source=share&expected_price_currency=eur&expected_price=48"
     },
     {
       "origin": "ALC",
@@ -521,6 +521,17 @@
     },
     {
       "origin": "ALC",
+      "destination": "MIL",
+      "price": 53,
+      "airline": "W4",
+      "departure": "2027-01-29",
+      "return": "2027-02-02",
+      "days": 4,
+      "transfers": 0,
+      "link": "https://www.aviasales.com/search/ALC2901MIL02021?t=W418012375001801245300000130ALCMXP18015732001801581000000130MXPALC_07d5df46da0be3cc403268953ff4a0d2_4722&search_date=20122026&expected_price_uuid=01a2931b-dc52-8031-6299-43a4884aa6dd&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LbozowV7T2y46FXFi0hG9Q&expected_price_source=share&expected_price_currency=eur&expected_price=53"
+    },
+    {
+      "origin": "ALC",
       "destination": "ROM",
       "price": 54,
       "airline": "FR",
@@ -529,17 +540,6 @@
       "days": 4,
       "transfers": 0,
       "link": "https://www.aviasales.com/search/ALC1101ROM15011?t=W417997006001799708100000125ALCFCO18000174001800025800000140FCOALC_49705517b35e6a6a63cd3e2917d05b68_4823&search_date=15122026&expected_price_uuid=01a27be2-5b35-8030-24f7-6c7e21a99970&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SeaVHyywR33qJnw9mv4PcA&expected_price_source=share&expected_price_currency=eur&expected_price=54"
-    },
-    {
-      "origin": "ALC",
-      "destination": "MIL",
-      "price": 54,
-      "airline": "W4",
-      "departure": "2027-01-29",
-      "return": "2027-02-02",
-      "days": 4,
-      "transfers": 0,
-      "link": "https://www.aviasales.com/search/ALC2901MIL02021?t=W418012375001801245300000130ALCMXP18015732001801581000000130MXPALC_07d5df46da0be3cc403268953ff4a0d2_4795&search_date=19122026&expected_price_uuid=01a29085-1544-8031-6d5d-90b5c895840c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LbozowV7T2y46FXFi0hG9Q&expected_price_source=share&expected_price_currency=eur&expected_price=54"
     },
     {
       "origin": "ALC",
@@ -588,6 +588,28 @@
     {
       "origin": "ALC",
       "destination": "BCN",
+      "price": 55,
+      "airline": "VY",
+      "departure": "2027-02-05",
+      "return": "2027-02-07",
+      "days": 2,
+      "transfers": 0,
+      "link": "https://www.aviasales.com/search/ALC0502BCN07021?t=VY18018105001801814700000070ALCBCN18019806001801984800000070BCNALC_13232f0d40ef8e8bedffefca43791b72_4905&search_date=20122026&expected_price_uuid=01a29215-2ba8-8031-25bd-01ba7a938924&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=ViJ-7R-5BiewjwyxHv5EEQ&expected_price_source=share&expected_price_currency=eur&expected_price=55"
+    },
+    {
+      "origin": "ALC",
+      "destination": "ROM",
+      "price": 56,
+      "airline": "FR",
+      "departure": "2027-01-30",
+      "return": "2027-02-01",
+      "days": 2,
+      "transfers": 0,
+      "link": "https://www.aviasales.com/search/ALC3001ROM01021?t=FR18013314001801338900000125ALCFCO18014625001801485600000385FCOCTAALC_e74e27707f4f257bf0c73a3da1d01f6e_4973&search_date=20122026&expected_price_uuid=01a291ec-b70e-8031-213a-5ad1d73ba361&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2oggny-UcKB4Ud6KtfJTCQ&expected_price_source=share&expected_price_currency=eur&expected_price=56"
+    },
+    {
+      "origin": "ALC",
+      "destination": "BCN",
       "price": 56,
       "airline": "VY",
       "departure": "2027-01-01",
@@ -631,14 +653,14 @@
     },
     {
       "origin": "ALC",
-      "destination": "PAR",
+      "destination": "KTW",
       "price": 57,
-      "airline": "FR",
-      "departure": "2027-01-30",
-      "return": "2027-02-03",
-      "days": 4,
+      "airline": "W6",
+      "departure": "2027-02-05",
+      "return": "2027-02-08",
+      "days": 3,
       "transfers": 0,
-      "link": "https://www.aviasales.com/search/ALC3001PAR03021?t=FR18013329001801341000000135ALCBVA18016362001801644000000130ORYALC_16610bbdb565220c552577b7bf1e8afd_5062&search_date=19122026&expected_price_uuid=01a28f73-6358-8030-6987-990a31cd1ad8&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=F2MJ-bCNOZDSXlC4aA9qwQ&expected_price_source=share&expected_price_currency=eur&expected_price=57"
+      "link": "https://www.aviasales.com/search/ALC0502KTW08021?t=W618018609001801872600000195ALCKTW18021051001802117400000205KTWALC_3826465f54a0207e8ba2835b94a98e53_5079&search_date=20122026&expected_price_uuid=01a29331-8564-8030-230c-73885ba58d6d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7obBMHTFNvt2jQrXKRW0rQ&expected_price_source=share&expected_price_currency=eur&expected_price=57"
     },
     {
       "origin": "ALC",
@@ -686,17 +708,6 @@
     },
     {
       "origin": "ALC",
-      "destination": "KTW",
-      "price": 58,
-      "airline": "W6",
-      "departure": "2027-02-05",
-      "return": "2027-02-08",
-      "days": 3,
-      "transfers": 0,
-      "link": "https://www.aviasales.com/search/ALC0502KTW08021?t=W618018609001801872600000195ALCKTW18021051001802117400000205KTWALC_3826465f54a0207e8ba2835b94a98e53_5150&search_date=19122026&expected_price_uuid=01a2908c-07db-8031-25b0-920137b4f403&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7obBMHTFNvt2jQrXKRW0rQ&expected_price_source=share&expected_price_currency=eur&expected_price=58"
-    },
-    {
-      "origin": "ALC",
       "destination": "ROM",
       "price": 58,
       "airline": "W4",
@@ -719,14 +730,25 @@
     },
     {
       "origin": "ALC",
-      "destination": "BUD",
+      "destination": "PAR",
       "price": 59,
-      "airline": "W6",
-      "departure": "2027-02-15",
-      "return": "2027-02-19",
+      "airline": "FR",
+      "departure": "2027-01-30",
+      "return": "2027-02-03",
       "days": 4,
       "transfers": 0,
-      "link": "https://www.aviasales.com/search/ALC1502BUD19021?t=W618026838001802694600000180ALCBUD18030150001803026700000195BUDALC_08167a08957ea83e03353b583cac3477_5242&search_date=19122026&expected_price_uuid=01a28deb-819f-8030-21bb-c2009cde19dc&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=roBs0EKJ4_Bkg2Y2Wy0koA&expected_price_source=share&expected_price_currency=eur&expected_price=59"
+      "link": "https://www.aviasales.com/search/ALC3001PAR03021?t=FR18013329001801341000000135ALCBVA18016362001801644000000130ORYALC_16610bbdb565220c552577b7bf1e8afd_5257&search_date=20122026&expected_price_uuid=01a2933e-4258-8030-eead-6ce961e0a04d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=F2MJ-bCNOZDSXlC4aA9qwQ&expected_price_source=share&expected_price_currency=eur&expected_price=59"
+    },
+    {
+      "origin": "ALC",
+      "destination": "CTA",
+      "price": 59,
+      "airline": "W4",
+      "departure": "2027-01-26",
+      "return": "2027-01-28",
+      "days": 2,
+      "transfers": 0,
+      "link": "https://www.aviasales.com/search/ALC2601CTA28011?t=W418009861001800994200000135ALCCTA18011439001801175700000530CTAMXPBGYALC_6f9123c4fdee540bb15123f062fecdab_5264&search_date=20122026&expected_price_uuid=01a29260-d417-8030-a865-424072acdc20&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=HZMmComGYr9gd10tvWiAVA&expected_price_source=share&expected_price_currency=eur&expected_price=59"
     },
     {
       "origin": "ALC",
@@ -796,6 +818,17 @@
     },
     {
       "origin": "ALC",
+      "destination": "BCN",
+      "price": 61,
+      "airline": "VY",
+      "departure": "2027-01-05",
+      "return": "2027-01-07",
+      "days": 2,
+      "transfers": 0,
+      "link": "https://www.aviasales.com/search/ALC0501BCN07011?t=VY17991738001799178000000070ALCBCN17993028001799307000000070BCNALC_51319ee3bc42c33b4c28a7d1a8a309e9_5380&search_date=20122026&expected_price_uuid=01a29246-922b-8030-6b58-de16bc6c8dbf&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=1yATPoCI7HaYdP8dBoC4Yg&expected_price_source=share&expected_price_currency=eur&expected_price=61"
+    },
+    {
+      "origin": "ALC",
       "destination": "VCE",
       "price": 61,
       "airline": "FR",
@@ -815,17 +848,6 @@
       "days": 7,
       "transfers": 0,
       "link": "https://www.aviasales.com/search/ALC2402BRS03031?t=U218035025001803508500000160ALCBRS18040926001804105200000150BRSALC_d8fdaf7f82d9be659e321d9fb7b3df1a_5424&search_date=15122026&expected_price_uuid=01a27a13-a9d8-8040-6745-391ee571d68d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dWhFIk5MpxbFEDSrILqCrA&expected_price_source=share&expected_price_currency=eur&expected_price=61"
-    },
-    {
-      "origin": "ALC",
-      "destination": "CPH",
-      "price": 62,
-      "airline": "FR",
-      "departure": "2027-01-30",
-      "return": "2027-02-01",
-      "days": 2,
-      "transfers": 0,
-      "link": "https://www.aviasales.com/search/ALC3001CPH01021?t=FR18013398001801352100000205ALCCPH18014616001801473900000205CPHALC_f454ee7252176e27616cb9613d8e342a_5483&search_date=19122026&expected_price_uuid=01a28dd1-c109-8030-602a-4937115ec07a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5Be4q5kX4PETFBNZg5bGSA&expected_price_source=share&expected_price_currency=eur&expected_price=62"
     },
     {
       "origin": "ALC",
@@ -917,6 +939,17 @@
     },
     {
       "origin": "ALC",
+      "destination": "KRK",
+      "price": 63,
+      "airline": "FR",
+      "departure": "2027-02-11",
+      "return": "2027-02-25",
+      "days": 14,
+      "transfers": 0,
+      "link": "https://www.aviasales.com/search/ALC1102KRK25021?t=FR18023259001802337300000190ALCKRK18035484001803560400000200KRKALC_1610cb275194fabdb9673d02ba0cd13c_5605&search_date=20122026&expected_price_uuid=01a292a6-7a49-8030-adce-b9a504ca3ba1&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fF7hED9YOx555nvUAqUWFg&expected_price_source=share&expected_price_currency=eur&expected_price=63"
+    },
+    {
+      "origin": "ALC",
       "destination": "GDN",
       "price": 64,
       "airline": "W6",
@@ -994,17 +1027,6 @@
     },
     {
       "origin": "ALC",
-      "destination": "KRK",
-      "price": 65,
-      "airline": "FR",
-      "departure": "2027-02-11",
-      "return": "2027-02-25",
-      "days": 14,
-      "transfers": 0,
-      "link": "https://www.aviasales.com/search/ALC1102KRK25021?t=FR18023259001802337300000190ALCKRK18035484001803560400000200KRKALC_1610cb275194fabdb9673d02ba0cd13c_5813&search_date=17122026&expected_price_uuid=01a28640-8b07-8030-66f8-e770e53a62bf&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fF7hED9YOx555nvUAqUWFg&expected_price_source=share&expected_price_currency=eur&expected_price=65"
-    },
-    {
-      "origin": "ALC",
       "destination": "RMO",
       "price": 65,
       "airline": "W4",
@@ -1035,6 +1057,17 @@
       "days": 3,
       "transfers": 0,
       "link": "https://www.aviasales.com/search/ALC0802OPO11021?t=W418020703001802072700000100ALCOPO18023751001802444400001095OPOMXPALC_efc376d9116fc69ec9ac6f44f273885e_5889&search_date=14122026&expected_price_uuid=01a2748c-28d6-8031-2c9e-283707bdc615&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=f-mcQnU4hLw5t3Bq5K95VQ&expected_price_source=share&expected_price_currency=eur&expected_price=66"
+    },
+    {
+      "origin": "ALC",
+      "destination": "BUD",
+      "price": 66,
+      "airline": "W6",
+      "departure": "2027-02-15",
+      "return": "2027-02-19",
+      "days": 4,
+      "transfers": 0,
+      "link": "https://www.aviasales.com/search/ALC1502BUD19021?t=W618026838001802694600000180ALCBUD18030150001803026700000195BUDALC_08167a08957ea83e03353b583cac3477_5861&search_date=20122026&expected_price_uuid=01a291e8-198c-8031-6b05-af680a7ca100&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=roBs0EKJ4_Bkg2Y2Wy0koA&expected_price_source=share&expected_price_currency=eur&expected_price=66"
     },
     {
       "origin": "ALC",
@@ -1137,6 +1170,17 @@
     },
     {
       "origin": "ALC",
+      "destination": "LIS",
+      "price": 68,
+      "airline": "FR",
+      "departure": "2027-02-17",
+      "return": "2027-02-21",
+      "days": 4,
+      "transfers": 0,
+      "link": "https://www.aviasales.com/search/ALC1702LIS21021?t=FR18028884001802891400000110ALCLIS18032436001803253200000100LISALC_072c89dd8ad11dd6037d2edb4fada358_6059&search_date=20122026&expected_price_uuid=01a29324-35c9-8030-683c-1dcc9660d13f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jlXAJjIhf160L-fsQ3hk0w&expected_price_source=share&expected_price_currency=eur&expected_price=68"
+    },
+    {
+      "origin": "ALC",
       "destination": "WAW",
       "price": 69,
       "airline": "FR",
@@ -1233,17 +1277,6 @@
       "days": 14,
       "transfers": 0,
       "link": "https://www.aviasales.com/search/ALC0102GDN15021?t=FR18015183001801530900000210ALCGDN18027126001802725800000220GDNALC_519f68acd2f7af7a3d544fcc2f0e374b_6231&search_date=18122026&expected_price_uuid=01a28b23-0a00-8031-2471-4ac3ad0518af&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_QbC4ZdpXN9exVjGtDbrrQ&expected_price_source=share&expected_price_currency=eur&expected_price=70"
-    },
-    {
-      "origin": "ALC",
-      "destination": "BUD",
-      "price": 71,
-      "airline": "FR",
-      "departure": "2027-01-29",
-      "return": "2027-02-01",
-      "days": 3,
-      "transfers": 1,
-      "link": "https://www.aviasales.com/search/ALC2901BUD01021?t=W618012639001801308300000740ALCSTNBUD18014598001801471500000195BUDALC_c408c331657e58c355513bc900974677_6305&search_date=19122026&expected_price_uuid=01a29060-5dc2-8030-a87c-84c99a308787&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OqjLIyYM19QgJVTv9Xwivw&expected_price_source=share&expected_price_currency=eur&expected_price=71"
     },
     {
       "origin": "ALC",
@@ -1467,6 +1500,17 @@
     },
     {
       "origin": "ALC",
+      "destination": "BUD",
+      "price": 77,
+      "airline": "FR",
+      "departure": "2027-01-29",
+      "return": "2027-02-01",
+      "days": 3,
+      "transfers": 1,
+      "link": "https://www.aviasales.com/search/ALC2901BUD01021?t=W618012639001801301100000620ALCSTNBUD18014598001801471500000195BUDALC_6fd2c40dba126859333f428dfdf97b99_6861&search_date=20122026&expected_price_uuid=01a292f8-5dbc-8030-29ce-878711f378af&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dNfDoBEcilcbxfFG459wPw&expected_price_source=share&expected_price_currency=eur&expected_price=77"
+    },
+    {
+      "origin": "ALC",
       "destination": "PAR",
       "price": 77,
       "airline": "FR",
@@ -1519,17 +1563,6 @@
       "days": 5,
       "transfers": 1,
       "link": "https://www.aviasales.com/search/ALC2812MRS02011?t=IB17984508001798478400000460ALCMADMRS17989335001798938900000090MRSALC_b019a80f4db1a2c15d0edc8feb90d11c_7026&search_date=16122026&expected_price_uuid=01a27fec-0f98-8040-69e3-305edb257468&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=k986ksQoit9EbgUfbaorrw&expected_price_source=share&expected_price_currency=eur&expected_price=79"
-    },
-    {
-      "origin": "ALC",
-      "destination": "LON",
-      "price": 79,
-      "airline": "U2",
-      "departure": "2026-12-26",
-      "return": "2026-12-30",
-      "days": 4,
-      "transfers": 0,
-      "link": "https://www.aviasales.com/search/ALC2612LON30121?t=U217983188001798324800000160ALCSEN17986482001798661400000160LTNALC_badc27ca79f2c184534041953aa2afa7_7018&search_date=19122026&expected_price_uuid=01a28e65-72bb-8030-a0a4-1133028b13c4&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6mOSCkR6Y7IjVj0ekcRT3g&expected_price_source=share&expected_price_currency=eur&expected_price=79"
     },
     {
       "origin": "ALC",
@@ -1610,6 +1643,17 @@
     },
     {
       "origin": "ALC",
+      "destination": "GVA",
+      "price": 83,
+      "airline": "U2",
+      "departure": "2027-01-28",
+      "return": "2027-01-31",
+      "days": 3,
+      "transfers": 0,
+      "link": "https://www.aviasales.com/search/ALC2801GVA31011?t=U218011271001801134600000125ALCGVA18013761001801383300000120GVAALC_257aac5ac11253f54ca7dae257ef51a5_7370&search_date=20122026&expected_price_uuid=01a29278-ac7a-8031-206c-c6579b25b36b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IC4W9yBQC0-fcJG0s2E3Ew&expected_price_source=share&expected_price_currency=eur&expected_price=83"
+    },
+    {
+      "origin": "ALC",
       "destination": "CGN",
       "price": 83,
       "airline": "FR",
@@ -1654,28 +1698,6 @@
     },
     {
       "origin": "ALC",
-      "destination": "PMI",
-      "price": 84,
-      "airline": "FR",
-      "departure": "2027-01-28",
-      "return": "2027-01-31",
-      "days": 3,
-      "transfers": 1,
-      "link": "https://www.aviasales.com/search/ALC2801PMI31011?t=FR18011778001801225500000795ALCBGYPMI18013932001801397100000065PMIALC_409aa895630295d331a2125303087b22_7506&search_date=15122026&expected_price_uuid=01a27bc2-e9ca-8030-2041-210ece5f43a7&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cywWstOFsNkPOrTOeA7nAA&expected_price_source=share&expected_price_currency=eur&expected_price=84"
-    },
-    {
-      "origin": "ALC",
-      "destination": "RAK",
-      "price": 84,
-      "airline": "FR",
-      "departure": "2027-01-23",
-      "return": "2027-01-26",
-      "days": 3,
-      "transfers": 0,
-      "link": "https://www.aviasales.com/search/ALC2301RAK26011?t=FR18007359001800739200000115ALCRAK18009894001801088100001585RAKLISALC_841aec7f541b4a65d2008b2b89ead459_7460&search_date=19122026&expected_price_uuid=01a28f71-7deb-8030-af05-c467ddb1c705&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=y9eckSQmQW-RuwyK4NeAeA&expected_price_source=share&expected_price_currency=eur&expected_price=84"
-    },
-    {
-      "origin": "ALC",
       "destination": "GDN",
       "price": 84,
       "airline": "FR",
@@ -1698,6 +1720,17 @@
     },
     {
       "origin": "ALC",
+      "destination": "WAW",
+      "price": 84,
+      "airline": "FR",
+      "departure": "2027-02-14",
+      "return": "2027-02-16",
+      "days": 2,
+      "transfers": 1,
+      "link": "https://www.aviasales.com/search/ALC1402WAW16021?t=W618026403001802679900000660ALCBTSWMI18027582001802771700000225WAWALC_4aac97a86b7858fecfc9cb0a4bc8867e_7491&search_date=20122026&expected_price_uuid=01a29241-8a9d-8040-a55b-8cfc22c5d822&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0ttXsQhtg0FpJhxR4K8_8Q&expected_price_source=share&expected_price_currency=eur&expected_price=84"
+    },
+    {
+      "origin": "ALC",
       "destination": "PAR",
       "price": 85,
       "airline": "VY",
@@ -1706,17 +1739,6 @@
       "days": 3,
       "transfers": 0,
       "link": "https://www.aviasales.com/search/ALC1401PAR17011?t=VY17999553001799963700000140ALCORY18001737001800181500000130ORYALC_9ce521da671b1bbb9a456bb202ce0292_7659&search_date=15122026&expected_price_uuid=01a278e4-4649-8030-6555-c64990d0b29f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xuveo6KdgQVRkgNTZMFVRQ&expected_price_source=share&expected_price_currency=eur&expected_price=85"
-    },
-    {
-      "origin": "ALC",
-      "destination": "RAK",
-      "price": 85,
-      "airline": "FR",
-      "departure": "2027-02-05",
-      "return": "2027-02-07",
-      "days": 2,
-      "transfers": 0,
-      "link": "https://www.aviasales.com/search/ALC0502RAK07021?t=FR18018318001801835100000115ALCRAK18020124001802022600000110RAKALC_40dcf429a5281c5393d4dd801c8f73fd_7573&search_date=15122026&expected_price_uuid=01a27b0e-acc3-8031-253d-23e810ad7715&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JUk4GBMqS9nVXERxqcDjQw&expected_price_source=share&expected_price_currency=eur&expected_price=85"
     },
     {
       "origin": "ALC",
@@ -1739,6 +1761,28 @@
       "days": 16,
       "transfers": 0,
       "link": "https://www.aviasales.com/search/ALC2612HAM11011?t=FR17983011001798312200000185ALCHAM17997027001799713500000180HAMALC_c9b6f8ccbfa71b3338896d659dc9a726_7781&search_date=17122026&expected_price_uuid=01a285d0-dcab-8030-6d7e-e45b9dcb5ac4&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=P4Z8J7M7eSvlkZepXUFk4Q&expected_price_source=share&expected_price_currency=eur&expected_price=87"
+    },
+    {
+      "origin": "ALC",
+      "destination": "RAK",
+      "price": 87,
+      "airline": "FR",
+      "departure": "2027-01-23",
+      "return": "2027-01-26",
+      "days": 3,
+      "transfers": 0,
+      "link": "https://www.aviasales.com/search/ALC2301RAK26011?t=FR18007359001800739200000115ALCRAK18009894001801088100001585RAKLISALC_841aec7f541b4a65d2008b2b89ead459_7729&search_date=20122026&expected_price_uuid=01a29207-3951-8030-63d9-ca5280174432&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=y9eckSQmQW-RuwyK4NeAeA&expected_price_source=share&expected_price_currency=eur&expected_price=87"
+    },
+    {
+      "origin": "ALC",
+      "destination": "CMN",
+      "price": 87,
+      "airline": "AT",
+      "departure": "2027-02-10",
+      "return": "2027-02-24",
+      "days": 14,
+      "transfers": 0,
+      "link": "https://www.aviasales.com/search/ALC1002CMN24021?t=AT18022614001802264100000105ALCCMN18034578001803467400000100CMNALC_f706e4c70196bc837759e9c81f70a6e7_7772&search_date=20122026&expected_price_uuid=01a292be-bedc-8030-2f98-3887ada415d9&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=1QCycP-zaxCAqj71su_fZw&expected_price_source=share&expected_price_currency=eur&expected_price=87"
     },
     {
       "origin": "ALC",
@@ -1786,17 +1830,6 @@
     },
     {
       "origin": "ALC",
-      "destination": "CMN",
-      "price": 89,
-      "airline": "AT",
-      "departure": "2027-02-10",
-      "return": "2027-02-24",
-      "days": 14,
-      "transfers": 0,
-      "link": "https://www.aviasales.com/search/ALC1002CMN24021?t=AT18022614001802264100000105ALCCMN18034578001803467400000100CMNALC_f706e4c70196bc837759e9c81f70a6e7_7955&search_date=17122026&expected_price_uuid=01a283f4-58cc-8031-6c0f-7d65094c7f2c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=1QCycP-zaxCAqj71su_fZw&expected_price_source=share&expected_price_currency=eur&expected_price=89"
-    },
-    {
-      "origin": "ALC",
       "destination": "PMO",
       "price": 90,
       "airline": "FR",
@@ -1827,6 +1860,17 @@
       "days": 5,
       "transfers": 1,
       "link": "https://www.aviasales.com/search/ALC0702BER12021?t=W418020382001802110800001210ALCMXPBER18024630001802508600000760BERTSFVCEALC_97464e00a8c6fc533e0116c9141a4c65_7963&search_date=16122026&expected_price_uuid=01a27e06-cbeb-8031-69be-e916835801fd&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wAtXFAX4GtDGodRd5FzmBQ&expected_price_source=share&expected_price_currency=eur&expected_price=90"
+    },
+    {
+      "origin": "ALC",
+      "destination": "LON",
+      "price": 91,
+      "airline": "FR",
+      "departure": "2026-12-26",
+      "return": "2026-12-30",
+      "days": 4,
+      "transfers": 0,
+      "link": "https://www.aviasales.com/search/ALC2612LON30121?t=FR17983221001798328100000160ALCSTN17986482001798661400000160LTNALC_19b290743dbd1a1240b5fe473cafbf9f_8081&search_date=20122026&expected_price_uuid=01a29274-3a2e-8030-ae19-57581f1215ee&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7fkWj8lfSEksTutyra1NNg&expected_price_source=share&expected_price_currency=eur&expected_price=91"
     },
     {
       "origin": "ALC",
@@ -1962,6 +2006,17 @@
     },
     {
       "origin": "ALC",
+      "destination": "MIL",
+      "price": 95,
+      "airline": "FR",
+      "departure": "2026-12-28",
+      "return": "2026-12-31",
+      "days": 3,
+      "transfers": 0,
+      "link": "https://www.aviasales.com/search/ALC2812MIL31121?t=FR17984406001798448100000125ALCMXP17987502001798758000000130MXPALC_f55fd066ab9f913da391b1162ec65e00_8436&search_date=20122026&expected_price_uuid=01a29255-e90e-8030-2a53-e900629546e4&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=N3V2rZ876D2d_gAAndxPdQ&expected_price_source=share&expected_price_currency=eur&expected_price=95"
+    },
+    {
+      "origin": "ALC",
       "destination": "WAW",
       "price": 96,
       "airline": "FR",
@@ -2006,17 +2061,6 @@
     },
     {
       "origin": "ALC",
-      "destination": "MIL",
-      "price": 97,
-      "airline": "FR",
-      "departure": "2026-12-28",
-      "return": "2026-12-31",
-      "days": 3,
-      "transfers": 0,
-      "link": "https://www.aviasales.com/search/ALC2812MIL31121?t=FR17984406001798448100000125ALCMXP17987502001798758000000130MXPALC_f55fd066ab9f913da391b1162ec65e00_8613&search_date=20122026&expected_price_uuid=01a290f0-dc6b-8030-65d9-b49203e288c8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=N3V2rZ876D2d_gAAndxPdQ&expected_price_source=share&expected_price_currency=eur&expected_price=97"
-    },
-    {
-      "origin": "ALC",
       "destination": "TTU",
       "price": 97,
       "airline": "FR",
@@ -2047,6 +2091,17 @@
       "days": 1,
       "transfers": 0,
       "link": "https://www.aviasales.com/search/ALC3112VIE01011?t=FR17987184001798728600000170ALCVIE17988210001798831800000180VIEALC_6ecbff0d7c5068aeee4a12aa5491f024_8759&search_date=16122026&expected_price_uuid=01a280a5-1cb5-8030-a35d-1e6e7681e081&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=usMEm7YeaMVK9b9lFGQkqA&expected_price_source=share&expected_price_currency=eur&expected_price=98"
+    },
+    {
+      "origin": "ALC",
+      "destination": "ROM",
+      "price": 98,
+      "airline": "W4",
+      "departure": "2027-01-04",
+      "return": "2027-01-08",
+      "days": 4,
+      "transfers": 0,
+      "link": "https://www.aviasales.com/search/ALC0401ROM08011?t=W417990781001799085600000125ALCFCO17994126001799421000000140FCOALC_763cec2b37e1ea024222804778896f36_8687&search_date=20122026&expected_price_uuid=01a29297-4a94-8030-a9ab-b6790fa4d859&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=t3JZC5Ta9idHWDO7J2f6Kw&expected_price_source=share&expected_price_currency=eur&expected_price=98"
     },
     {
       "origin": "ALC",
@@ -2237,6 +2292,17 @@
     },
     {
       "origin": "ALC",
+      "destination": "OPO",
+      "price": 102,
+      "airline": "IB",
+      "departure": "2027-02-05",
+      "return": "2027-02-10",
+      "days": 5,
+      "transfers": 1,
+      "link": "https://www.aviasales.com/search/ALC0502OPO10021?t=FR18018630001801951200001530ALCMADOPO18022398001802275800000540OPOMXPALC_e061bca4559633b4c1341c0e0790dcaa_9098&search_date=20122026&expected_price_uuid=01a29321-fd99-8030-aee0-dcf97704c5ce&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vK6KtSthednjDvjhIe0TTw&expected_price_source=share&expected_price_currency=eur&expected_price=102"
+    },
+    {
+      "origin": "ALC",
       "destination": "GDN",
       "price": 103,
       "airline": "FR",
@@ -2245,17 +2311,6 @@
       "days": 3,
       "transfers": 0,
       "link": "https://www.aviasales.com/search/ALC3101GDN03021?t=FR18013902001801402800000210ALCGDN18016419001801687200000755GDNSTNLGWALC_ff638cac436e03cb0577bfb0bdfe1114_9147&search_date=18122026&expected_price_uuid=01a2891e-7af3-8031-6835-0043a701d9da&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=luGfDFnBaOzlW0cK0HETUQ&expected_price_source=share&expected_price_currency=eur&expected_price=103"
-    },
-    {
-      "origin": "ALC",
-      "destination": "BCN",
-      "price": 104,
-      "airline": "VY",
-      "departure": "2026-12-25",
-      "return": "2026-12-27",
-      "days": 2,
-      "transfers": 0,
-      "link": "https://www.aviasales.com/search/ALC2512BCN27121?t=VY17981859001798190100000070ALCBCN17983518001798356000000070BCNALC_e27068afe6228c6f280d8830fbcc6306_9165&search_date=18122026&expected_price_uuid=01a289e8-9beb-8031-20b8-cd00e07ecb7b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LeawKhjPe2jY-Q1tvhc4Vw&expected_price_source=share&expected_price_currency=eur&expected_price=104"
     },
     {
       "origin": "ALC",
@@ -2311,17 +2366,6 @@
       "days": 1,
       "transfers": 0,
       "link": "https://www.aviasales.com/search/ALC2412BCN25121?t=VY17980953001798099500000070ALCBCN17982348001798239000000070BCNALC_6fa6a88bba71fd1bf47d1b2fc3c3d0b8_9286&search_date=18122026&expected_price_uuid=01a28957-60c8-8031-6dc7-0cb64530058e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=FRzBwGLgRnGHUR4RyB9Nvw&expected_price_source=share&expected_price_currency=eur&expected_price=105"
-    },
-    {
-      "origin": "ALC",
-      "destination": "LON",
-      "price": 105,
-      "airline": "U2",
-      "departure": "2027-01-26",
-      "return": "2027-01-28",
-      "days": 2,
-      "transfers": 0,
-      "link": "https://www.aviasales.com/search/ALC2601LON28011?t=U218009654001800971400000160ALCSEN18011487001801234800001375LTNMXPALC_335cf5fe1e7c21fb43ee5d5ef17aeddd_9254&search_date=18122026&expected_price_uuid=01a28b15-ce89-8030-6320-ddf1e6c9748c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LyC8BrHe3cPVUoTuGJvxvQ&expected_price_source=share&expected_price_currency=eur&expected_price=105"
     },
     {
       "origin": "ALC",
@@ -2556,17 +2600,6 @@
     },
     {
       "origin": "ALC",
-      "destination": "FMM",
-      "price": 112,
-      "airline": "W4",
-      "departure": "2027-01-27",
-      "return": "2027-01-31",
-      "days": 4,
-      "transfers": 2,
-      "link": "https://www.aviasales.com/search/ALC2701FMM31011?t=FR18010653001801154100001480ALCFCOPMOFMM18013968001801405500000145FMMALC_b0d91d6670a4b85cfdc4524392a5f1eb_9905&search_date=19122026&expected_price_uuid=01a28cfe-2e19-8030-aff1-2b426f7972bb&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Yt6eKdWIyMF8tTMs-6bhqg&expected_price_source=share&expected_price_currency=eur&expected_price=112"
-    },
-    {
-      "origin": "ALC",
       "destination": "LIS",
       "price": 112,
       "airline": "YW",
@@ -2633,6 +2666,17 @@
     },
     {
       "origin": "ALC",
+      "destination": "FMM",
+      "price": 114,
+      "airline": "W4",
+      "departure": "2027-01-27",
+      "return": "2027-01-31",
+      "days": 4,
+      "transfers": 2,
+      "link": "https://www.aviasales.com/search/ALC2701FMM31011?t=FR18010653001801154100001480ALCFCOPMOFMM18013968001801405500000145FMMALC_b0d91d6670a4b85cfdc4524392a5f1eb_10078&search_date=20122026&expected_price_uuid=01a29225-a6f5-8030-6de3-09469dcc8e8f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Yt6eKdWIyMF8tTMs-6bhqg&expected_price_source=share&expected_price_currency=eur&expected_price=114"
+    },
+    {
+      "origin": "ALC",
       "destination": "BCN",
       "price": 115,
       "airline": "W6",
@@ -2641,6 +2685,17 @@
       "days": 4,
       "transfers": 1,
       "link": "https://www.aviasales.com/search/ALC2112BCN25121?t=W617978454001797939000001560ALCBTSBCN17982348001798239000000070BCNALC_44a376085b89852a2b785d58eba69a8b_10173&search_date=19122026&expected_price_uuid=01a28fc8-9614-8031-27cd-172099bbcac9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SS78R3Y-Mq3IpzO2F5JhCQ&expected_price_source=share&expected_price_currency=eur&expected_price=115"
+    },
+    {
+      "origin": "ALC",
+      "destination": "NAP",
+      "price": 115,
+      "airline": "VY",
+      "departure": "2027-01-07",
+      "return": "2027-01-09",
+      "days": 2,
+      "transfers": 1,
+      "link": "https://www.aviasales.com/search/ALC0701NAP09011?t=W417993049001799321100000270ALCBCNNAP17994918001799529900000635NAPMXPALC_248e320c352fa5fef4776fec23baff09_10238&search_date=20122026&expected_price_uuid=01a291cf-f11d-8030-6dc5-f4d77848e375&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Gzdcls_pGasClvAxkoCFeg&expected_price_source=share&expected_price_currency=eur&expected_price=115"
     },
     {
       "origin": "ALC",
@@ -2696,17 +2751,6 @@
       "days": 12,
       "transfers": 1,
       "link": "https://www.aviasales.com/search/ALC1701CPH29011?t=FR18001710001800208200000620ALCTSFVCECPH18012024001801214700000205CPHALC_b2e4342641f6c59acf35ca3d4b814aab_10384&search_date=13122026&expected_price_uuid=01a26f82-4917-8031-2d3f-4c0d9a7dbc84&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CAK0-JdhDnEzyxbVHTSaqw&expected_price_source=share&expected_price_currency=eur&expected_price=116"
-    },
-    {
-      "origin": "ALC",
-      "destination": "BTS",
-      "price": 117,
-      "airline": "W6",
-      "departure": "2026-12-25",
-      "return": "2026-12-30",
-      "days": 5,
-      "transfers": 0,
-      "link": "https://www.aviasales.com/search/ALC2512BTS30121?t=W617981910001798201800000180ALCBTS17986092001798620300000185BTSALC_33ac903bff51a9e412e301b00c81b8f2_10389&search_date=19122026&expected_price_uuid=01a29067-6900-8030-6f78-2ed4ee7a6a2f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3unw5NJ9US9iwUS3iEIcpg&expected_price_source=share&expected_price_currency=eur&expected_price=117"
     },
     {
       "origin": "ALC",
@@ -2784,17 +2828,6 @@
       "days": 6,
       "transfers": 0,
       "link": "https://www.aviasales.com/search/ALC2512AMS31121?t=VY17981994001798209900000175ALCAMS17987505001798796700000770AMSDUBALC_b3c99c20216c4065cfabe04cd03ead20_10527&search_date=19122026&expected_price_uuid=01a28c40-93b6-8030-ead4-7df630feaa0c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nrryDCicoB1yLnn9TnKyyA&expected_price_source=share&expected_price_currency=eur&expected_price=119"
-    },
-    {
-      "origin": "ALC",
-      "destination": "BUD",
-      "price": 119,
-      "airline": "FR",
-      "departure": "2026-12-20",
-      "return": "2026-12-21",
-      "days": 1,
-      "transfers": 0,
-      "link": "https://www.aviasales.com/search/ALC2012BUD21121?t=FR17977533001797764100000180ALCBUD17978808001797891900000185BUDALC_c8fecbaf5f771f199a3264473a38fbb0_10679&search_date=17122026&expected_price_uuid=01a28426-9fa5-8030-2a7c-30c1a28903d7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bUoc0MIrH-A6wcwPO7VmTQ&expected_price_source=share&expected_price_currency=eur&expected_price=119"
     },
     {
       "origin": "ALC",
@@ -2886,6 +2919,28 @@
     },
     {
       "origin": "ALC",
+      "destination": "REK",
+      "price": 121,
+      "airline": "FR",
+      "departure": "2027-02-09",
+      "return": "2027-02-14",
+      "days": 5,
+      "transfers": 1,
+      "link": "https://www.aviasales.com/search/ALC0902REK14021?t=U218021612001802250600001550ALCMANKEF18025992001802649000000770KEFMANALC_65c246c377d306c3f78599d83fd5bb7c_10792&search_date=20122026&expected_price_uuid=01a292a9-17b1-8030-2425-c047300a62ef&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nkMtq_yL-XeEIfpnxVG1DA&expected_price_source=share&expected_price_currency=eur&expected_price=121"
+    },
+    {
+      "origin": "ALC",
+      "destination": "OPO",
+      "price": 122,
+      "airline": "UX",
+      "departure": "2026-12-20",
+      "return": "2026-12-27",
+      "days": 7,
+      "transfers": 1,
+      "link": "https://www.aviasales.com/search/ALC2012OPO27121?t=FR17977995001797835500000660ALCMADOPO17984040001798413300000095OPOALC_8a9bd670939de7b6676a0e99f0db12df_10833&search_date=20122026&expected_price_uuid=01a2926e-c03d-8031-2271-5581de94c262&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=aPQc3yqGL6f9QFZDv_kB9w&expected_price_source=share&expected_price_currency=eur&expected_price=122"
+    },
+    {
+      "origin": "ALC",
       "destination": "GDN",
       "price": 122,
       "airline": "W4",
@@ -2919,17 +2974,6 @@
     },
     {
       "origin": "ALC",
-      "destination": "REK",
-      "price": 122,
-      "airline": "FR",
-      "departure": "2027-02-09",
-      "return": "2027-02-14",
-      "days": 5,
-      "transfers": 1,
-      "link": "https://www.aviasales.com/search/ALC0902REK14021?t=U218021612001802250600001550ALCMANKEF18025992001802649000000770KEFMANALC_65c246c377d306c3f78599d83fd5bb7c_10851&search_date=19122026&expected_price_uuid=01a28e31-96af-8030-e550-9c0fb4a37622&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nkMtq_yL-XeEIfpnxVG1DA&expected_price_source=share&expected_price_currency=eur&expected_price=122"
-    },
-    {
-      "origin": "ALC",
       "destination": "EVN",
       "price": 123,
       "airline": "FR",
@@ -2960,6 +3004,17 @@
       "days": 9,
       "transfers": 0,
       "link": "https://www.aviasales.com/search/ALC0102GDN10021?t=FR18015183001801530900000210ALCGDN18022467001802292000000755GDNSTNLGWALC_8a0def44e4681e868e631f836d93af93_10964&search_date=15122026&expected_price_uuid=01a27c20-b086-8030-e667-23de903f7806&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=tkr9MENu_RZRRevFuR2tFQ&expected_price_source=share&expected_price_currency=eur&expected_price=123"
+    },
+    {
+      "origin": "ALC",
+      "destination": "BCN",
+      "price": 124,
+      "airline": "VY",
+      "departure": "2026-12-25",
+      "return": "2026-12-27",
+      "days": 2,
+      "transfers": 0,
+      "link": "https://www.aviasales.com/search/ALC2512BCN27121?t=VY17981859001798190100000070ALCBCN17983518001798356000000070BCNALC_e27068afe6228c6f280d8830fbcc6306_11033&search_date=20122026&expected_price_uuid=01a29325-3f3b-8030-e0bb-835110429691&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LeawKhjPe2jY-Q1tvhc4Vw&expected_price_source=share&expected_price_currency=eur&expected_price=124"
     },
     {
       "origin": "ALC",
@@ -3004,6 +3059,17 @@
       "days": 3,
       "transfers": 1,
       "link": "https://www.aviasales.com/search/ALC0602OPO09021?t=V718019236001802019000001650ALCOVDOPO18022101001802267400000895OPOBCNALC_35c1f2bf5a0ad56108bc09023436a97d_11062&search_date=14122026&expected_price_uuid=01a27493-459a-8030-e544-17ce81e05567&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=I_ibtxUcGFF9ZrF4Gmc_Ug&expected_price_source=share&expected_price_currency=eur&expected_price=124"
+    },
+    {
+      "origin": "ALC",
+      "destination": "BTS",
+      "price": 125,
+      "airline": "W6",
+      "departure": "2026-12-25",
+      "return": "2026-12-30",
+      "days": 5,
+      "transfers": 0,
+      "link": "https://www.aviasales.com/search/ALC2512BTS30121?t=W617981910001798201800000180ALCBTS17986092001798620300000185BTSALC_33ac903bff51a9e412e301b00c81b8f2_11175&search_date=20122026&expected_price_uuid=01a2931f-35bc-8030-63ee-d8da2361ac94&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3unw5NJ9US9iwUS3iEIcpg&expected_price_source=share&expected_price_currency=eur&expected_price=125"
     },
     {
       "origin": "ALC",
@@ -3052,13 +3118,13 @@
     {
       "origin": "ALC",
       "destination": "PMI",
-      "price": 127,
+      "price": 126,
       "airline": "UX",
-      "departure": "2026-12-20",
-      "return": "2026-12-20",
-      "days": 0,
-      "transfers": 0,
-      "link": "https://www.aviasales.com/search/ALC2012PMI20121?t=UX17977572001797760500000055ALCPMI17978010001797840600000660PMIMADALC_85272c38c45c15e048c71f54d6e268c2_11237&search_date=18122026&expected_price_uuid=01a288ac-b1e4-8030-ed87-a8d2d62ae150&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GBQg8DiTts66LUtfwEpLXg&expected_price_source=share&expected_price_currency=eur&expected_price=127"
+      "departure": "2027-01-05",
+      "return": "2027-01-08",
+      "days": 3,
+      "transfers": 1,
+      "link": "https://www.aviasales.com/search/ALC0501PMI08011?t=I217991819001799220300000640ALCMADPMI17994453001799482200000615PMIBCNALC_aee9fb9ebb379021fbe45fb78ac7b03e_11227&search_date=20122026&expected_price_uuid=01a29245-f349-8030-ecd5-435d265a9720&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=f7EC52GEMckJyGB8Fa9BOQ&expected_price_source=share&expected_price_currency=eur&expected_price=126"
     },
     {
       "origin": "ALC",
@@ -3249,6 +3315,17 @@
     },
     {
       "origin": "ALC",
+      "destination": "BUD",
+      "price": 134,
+      "airline": "FR",
+      "departure": "2026-12-20",
+      "return": "2026-12-21",
+      "days": 1,
+      "transfers": 0,
+      "link": "https://www.aviasales.com/search/ALC2012BUD21121?t=FR17977746001797785400000180ALCBUD17978808001797891900000185BUDALC_d6fc5551e659bcebdaaa9805cffb240a_11982&search_date=17122026&expected_price_uuid=01a28426-9fa5-8030-2a7c-30c1a28903d7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Ot-gnnDGTrcoEUGBAjNEoA&expected_price_source=share&expected_price_currency=eur&expected_price=134"
+    },
+    {
+      "origin": "ALC",
       "destination": "PAR",
       "price": 134,
       "airline": "UX",
@@ -3257,17 +3334,6 @@
       "days": 2,
       "transfers": 1,
       "link": "https://www.aviasales.com/search/ALC0801PAR10011?t=TO17994411001799488500000790ALCMADORY17995689001799576700000130ORYALC_cc96acaa59dc48edaccb2ba26c5c1a5e_11953&search_date=18122026&expected_price_uuid=01a28792-842e-8031-281d-7cd85bf10e4c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=tZfIFrObAasN_NX6bgbFHQ&expected_price_source=share&expected_price_currency=eur&expected_price=134"
-    },
-    {
-      "origin": "ALC",
-      "destination": "GDN",
-      "price": 135,
-      "airline": "X5",
-      "departure": "2027-01-04",
-      "return": "2027-01-08",
-      "days": 4,
-      "transfers": 1,
-      "link": "https://www.aviasales.com/search/ALC0401GDN08011?t=FR17990955001799158500001050ALCMADGDN17994399001799453100000220GDNALC_bfdfb7990a283ed7bcac7b01650b7e55_12029&search_date=16122026&expected_price_uuid=01a280b0-1ab4-8030-a08c-167bd12b8939&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_ei0eMB2eIDX594R_8D5Uw&expected_price_source=share&expected_price_currency=eur&expected_price=135"
     },
     {
       "origin": "ALC",
@@ -3587,28 +3653,6 @@
       "days": 21,
       "transfers": 0,
       "link": "https://www.aviasales.com/search/ALC2502GDN18031?t=FR18035871001803599700000210ALCGDN18053874001805440800000890GDNBCNALC_d5a58a7756e6358be53b452aab8105ac_12818&search_date=18122026&expected_price_uuid=01a28929-6772-8030-29bc-00ce15443131&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=mEsfxAvPS6tohALZly_DgQ&expected_price_source=share&expected_price_currency=eur&expected_price=145"
-    },
-    {
-      "origin": "ALC",
-      "destination": "GDN",
-      "price": 146,
-      "airline": "VY",
-      "departure": "2027-01-05",
-      "return": "2027-01-08",
-      "days": 3,
-      "transfers": 1,
-      "link": "https://www.aviasales.com/search/ALC0501GDN08011?t=W617991321001799278200002435ALCBCNGDN17994345001799507400001215GDNFCOALC_4b9ce21b9c5644bea3e1459b9aff3724_13029&search_date=16122026&expected_price_uuid=01a280ad-1487-8030-2e5f-08acef7d4cb8&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SYhXwUZ0BYv21yYKijClcA&expected_price_source=share&expected_price_currency=eur&expected_price=146"
-    },
-    {
-      "origin": "ALC",
-      "destination": "BIO",
-      "price": 147,
-      "airline": "UX",
-      "departure": "2026-12-20",
-      "return": "2026-12-28",
-      "days": 8,
-      "transfers": 1,
-      "link": "https://www.aviasales.com/search/ALC2012BIO28121?t=VY17977701001797797100000450ALCMADBIO17984985001798503300000080BIOALC_5496628f574d45bae65b4ba573600911_13018&search_date=18122026&expected_price_uuid=01a289d6-8724-8031-27f4-933b867fd26c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ujs4r8qSD61F1mu7NZgIwA&expected_price_source=share&expected_price_currency=eur&expected_price=147"
     },
     {
       "origin": "ALC",
@@ -4052,6 +4096,17 @@
     },
     {
       "origin": "ALC",
+      "destination": "BIO",
+      "price": 169,
+      "airline": "VY",
+      "departure": "2026-12-20",
+      "return": "2026-12-28",
+      "days": 8,
+      "transfers": 0,
+      "link": "https://www.aviasales.com/search/ALC2012BIO28121?t=VY17977740001797779100000085ALCBIO17984985001798503300000080BIOALC_f41640f2e09ae7269933e3866b585245_14977&search_date=18122026&expected_price_uuid=01a289d6-8724-8031-27f4-933b867fd26c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wZXH78dx0gclomoAWNLT0w&expected_price_source=share&expected_price_currency=eur&expected_price=169"
+    },
+    {
+      "origin": "ALC",
       "destination": "IST",
       "price": 169,
       "airline": "PC",
@@ -4085,17 +4140,6 @@
     },
     {
       "origin": "ALC",
-      "destination": "HAJ",
-      "price": 171,
-      "airline": "EW",
-      "departure": "2026-12-20",
-      "return": "2026-12-31",
-      "days": 11,
-      "transfers": 0,
-      "link": "https://www.aviasales.com/search/ALC2012HAJ31121?t=EW17977566001797767100000175ALCHAJ17987406001798751100000175HAJALC_d444acb0627f5c7d8b47509bee1a60e4_15206&search_date=18122026&expected_price_uuid=01a2896f-e9f5-8030-24ab-91a3d6053e47&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EOkgW1gvWD-1NQaaA5fGSg&expected_price_source=share&expected_price_currency=eur&expected_price=171"
-    },
-    {
-      "origin": "ALC",
       "destination": "NUE",
       "price": 171,
       "airline": "FR",
@@ -4118,17 +4162,6 @@
     },
     {
       "origin": "ALC",
-      "destination": "EVN",
-      "price": 173,
-      "airline": "PC",
-      "departure": "2027-01-12",
-      "return": "2027-01-19",
-      "days": 7,
-      "transfers": 1,
-      "link": "https://www.aviasales.com/search/ALC1201EVN19011?t=PC17997567001799807400000665ALCSAWEVN18003603001800453000001725EVNOTPBCNALC_c99fdbf010c72b0f1d4f6659cdd6c9a1_15347&search_date=16122026&expected_price_uuid=01a27ca2-2738-8031-211d-390a5cbd403c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=sNA2vbrgjnl9IrR2xl0OKQ&expected_price_source=share&expected_price_currency=eur&expected_price=173"
-    },
-    {
-      "origin": "ALC",
       "destination": "VIE",
       "price": 175,
       "airline": "FR",
@@ -4140,6 +4173,17 @@
     },
     {
       "origin": "ALC",
+      "destination": "RMO",
+      "price": 175,
+      "airline": "W4",
+      "departure": "2026-12-27",
+      "return": "2027-01-03",
+      "days": 7,
+      "transfers": 0,
+      "link": "https://www.aviasales.com/search/ALC2712RMO03011?t=W417983620001798379400000230ALCRMO17989533001798964100000240RMOALC_a4bfa8ade93a1586d0f8804fa980ece2_15581&search_date=20122026&expected_price_uuid=01a2919c-f366-8031-69b7-5ec562d01164&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=l64wLyoB03hStiyuelX0Jg&expected_price_source=share&expected_price_currency=eur&expected_price=175"
+    },
+    {
+      "origin": "ALC",
       "destination": "ZRH",
       "price": 175,
       "airline": "X5",
@@ -4148,17 +4192,6 @@
       "days": 0,
       "transfers": 1,
       "link": "https://www.aviasales.com/search/ALC1102ZRH11021?t=UX18023493001802367000000295ALCMADZRH18023829001802431500000810ZRHFCOALC_ee30fb9519db4b14325b7b519e9688ce_15660&search_date=17122026&expected_price_uuid=01a285ca-e0d5-8040-2ddd-d3496a53d13d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CnblezF5xVGZYbwTiPQbOQ&expected_price_source=share&expected_price_currency=eur&expected_price=175"
-    },
-    {
-      "origin": "ALC",
-      "destination": "BAK",
-      "price": 176,
-      "airline": "W4",
-      "departure": "2027-01-15",
-      "return": "2027-01-22",
-      "days": 7,
-      "transfers": 2,
-      "link": "https://www.aviasales.com/search/ALC1501BAK22011?t=W418000285001800139800001675ALCFCOBUDGYD18006597001800717000001135GYDFCOALC_3db58f5de1d19e9d138a5bdecf941b04_15584&search_date=16122026&expected_price_uuid=01a27cb4-6956-8030-e664-041c52c26ee9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=P5bvrrDzmAJrHXDIkHkRbA&expected_price_source=share&expected_price_currency=eur&expected_price=176"
     },
     {
       "origin": "ALC",
@@ -4239,14 +4272,14 @@
     },
     {
       "origin": "ALC",
-      "destination": "IST",
+      "destination": "TCI",
       "price": 180,
-      "airline": "MW",
-      "departure": "2027-02-14",
-      "return": "2027-02-16",
-      "days": 2,
-      "transfers": 2,
-      "link": "https://www.aviasales.com/search/ALC1402IST16021?t=PC18026259001802682900000830ALCCTABUDIST18027744001802804400000620SAWDUSNRNALC_a7049fb5c49ea8a3ead351e61365d750_15986&search_date=19122026&expected_price_uuid=01a28b9c-60a0-8040-a1cb-7071cd09430a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=U_MTlZGsaEhLd-6QhoPgqw&expected_price_source=share&expected_price_currency=eur&expected_price=180"
+      "airline": "FR",
+      "departure": "2026-12-30",
+      "return": "2027-01-08",
+      "days": 9,
+      "transfers": 1,
+      "link": "https://www.aviasales.com/search/ALC3012TCI08011?t=FR17986542001798679700000485ALCEMATFS17994339001799496600000985TFSSTNALC_11dd7da6f794139f5a1e0b54e9ad6f94_15994&search_date=20122026&expected_price_uuid=01a292b0-7b91-8030-acca-966cbc3133b5&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LYP2eHgCH7dVnenbpazjYA&expected_price_source=share&expected_price_currency=eur&expected_price=180"
     },
     {
       "origin": "ALC",
@@ -4357,6 +4390,17 @@
       "days": 0,
       "transfers": 0,
       "link": "https://www.aviasales.com/search/ALC2212PAR22121?t=FR17979327001797940800000135ALCBVA17979675001798013400000765ORYMADALC_eb4e61df1f909f3a8bf35d09ca5be069_16931&search_date=15122026&expected_price_uuid=01a27978-d761-8031-2f1f-168c4c1ab4ce&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qiSrpLEbbGm0NYsReTQFOw&expected_price_source=share&expected_price_currency=eur&expected_price=189"
+    },
+    {
+      "origin": "ALC",
+      "destination": "PRG",
+      "price": 190,
+      "airline": "W9",
+      "departure": "2026-12-28",
+      "return": "2027-01-11",
+      "days": 14,
+      "transfers": 1,
+      "link": "https://www.aviasales.com/search/ALC2812PRG11011?t=EW17984913001798581600001505ALCLTNLGWPRG17996655001799676300000180PRGALC_43b2551b50c82fdb87dc4587e5d48ded_16894&search_date=20122026&expected_price_uuid=01a2931d-c284-8031-2e44-b99a96ae34ca&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=KdsdtRBeQfKLfgMaO-e-FQ&expected_price_source=share&expected_price_currency=eur&expected_price=190"
     },
     {
       "origin": "ALC",
@@ -4525,17 +4569,6 @@
     },
     {
       "origin": "ALC",
-      "destination": "PRG",
-      "price": 204,
-      "airline": "EW",
-      "departure": "2026-12-21",
-      "return": "2026-12-27",
-      "days": 6,
-      "transfers": 0,
-      "link": "https://www.aviasales.com/search/ALC2112PRG27121?t=IB17978643001797874200000165ALCPRG17983743001798404900000510PRGMADALC_7a6fa5289ce9e5479fae838dbaab82a6_18230&search_date=13122026&expected_price_uuid=01a26ef5-7bb5-8030-2d0f-738e13d11468&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=70yFe3rTw0Xl2hLds8Ov9g&expected_price_source=share&expected_price_currency=eur&expected_price=204"
-    },
-    {
-      "origin": "ALC",
       "destination": "OVD",
       "price": 204,
       "airline": "VY",
@@ -4613,6 +4646,17 @@
     },
     {
       "origin": "ALC",
+      "destination": "CGN",
+      "price": 210,
+      "airline": "FR",
+      "departure": "2026-12-21",
+      "return": "2026-12-27",
+      "days": 6,
+      "transfers": 0,
+      "link": "https://www.aviasales.com/search/ALC2112CGN27121?t=FR17978751001797884700000160ALCCGN17983971001798529400002205CGNSOFBCNALC_4d1cc8f95c0e3fb8b65171d0c8b3b0b5_18787&search_date=16122026&expected_price_uuid=01a2810e-10c9-8031-2779-460c6e737677&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LoDRoFuJvIjrUDuhZJh_iQ&expected_price_source=share&expected_price_currency=eur&expected_price=210"
+    },
+    {
+      "origin": "ALC",
       "destination": "MUC",
       "price": 212,
       "airline": "IB",
@@ -4621,17 +4665,6 @@
       "days": 9,
       "transfers": 1,
       "link": "https://www.aviasales.com/search/ALC2512MUC03011?t=IB17981901001798224900000580ALCMADMUC17990103001799047200000615MUCBCNALC_fc6368619258863b0c4bc5b9fd23f538_18939&search_date=15122026&expected_price_uuid=01a2799c-0d57-8031-20d8-34333e80abbe&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Mx5K6BT3oVaAd_2biDt61A&expected_price_source=share&expected_price_currency=eur&expected_price=212"
-    },
-    {
-      "origin": "ALC",
-      "destination": "ORN",
-      "price": 216,
-      "airline": "VY",
-      "departure": "2026-12-27",
-      "return": "2027-01-03",
-      "days": 7,
-      "transfers": 0,
-      "link": "https://www.aviasales.com/search/ALC2712ORN03011?t=VY17983530001798356300000055ALCORN17989641001798967700000060ORNALC_0f2ea919f43dbafe5d95e6f982c57632_19304&search_date=16122026&expected_price_uuid=01a28097-e71c-8040-6b3c-92137863b3d9&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4QJQn3jOnFoyLB7WaUouQg&expected_price_source=share&expected_price_currency=eur&expected_price=216"
     },
     {
       "origin": "ALC",
@@ -4654,17 +4687,6 @@
       "days": 14,
       "transfers": 0,
       "link": "https://www.aviasales.com/search/ALC2512IST08011?t=PC17982015001798222200000225ALCSAW17994006001799407200000230SAWALC_e3aa83923e23d44a6979f89ce1980131_19655&search_date=13122026&expected_price_uuid=01a270c2-758d-8030-2935-85c564031042&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=opQjEDajD34I-4_DWIRdZg&expected_price_source=share&expected_price_currency=eur&expected_price=219"
-    },
-    {
-      "origin": "ALC",
-      "destination": "PAR",
-      "price": 220,
-      "airline": "TO",
-      "departure": "2026-12-20",
-      "return": "2026-12-26",
-      "days": 6,
-      "transfers": 0,
-      "link": "https://www.aviasales.com/search/ALC2012PAR26121?t=TO17977650001797773400000140ALCORY17983092001798356000000780ORYBCNALC_dc6eefd00f44c161aadc9ba5430fb95e_19492&search_date=19122026&expected_price_uuid=01a28ee5-6201-8031-25f7-e820c81407bd&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=I2FL4yZ9vwdFPoDSfn6VIg&expected_price_source=share&expected_price_currency=eur&expected_price=220"
     },
     {
       "origin": "ALC",
@@ -4701,17 +4723,6 @@
     },
     {
       "origin": "ALC",
-      "destination": "TCI",
-      "price": 227,
-      "airline": "LS",
-      "departure": "2026-12-30",
-      "return": "2027-01-08",
-      "days": 9,
-      "transfers": 1,
-      "link": "https://www.aviasales.com/search/ALC3012TCI08011?t=LS17986299001798720800001575ALCBRSTFS17994240001799490600001050TFSBHXALC_4246a2d42088e9464fafd589530ba359_20110&search_date=18122026&expected_price_uuid=01a28a97-cd87-8030-a539-fbf7802cb734&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jod3nMpAcIlXgKfOaL-fxA&expected_price_source=share&expected_price_currency=eur&expected_price=227"
-    },
-    {
-      "origin": "ALC",
       "destination": "RAK",
       "price": 229,
       "airline": "AT",
@@ -4745,6 +4756,17 @@
     },
     {
       "origin": "ALC",
+      "destination": "HAJ",
+      "price": 234,
+      "airline": "W4",
+      "departure": "2026-12-20",
+      "return": "2026-12-31",
+      "days": 11,
+      "transfers": 1,
+      "link": "https://www.aviasales.com/search/ALC2012HAJ31121?t=EW17977821001797804300000370ALCFCOHAJ17987406001798751100000175HAJALC_f697a8f4bd7b634746b02e6be07721d1_20764&search_date=18122026&expected_price_uuid=01a2896f-e9f5-8030-24ab-91a3d6053e47&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=RmWirmNEPzvLuNTsE2n3pA&expected_price_source=share&expected_price_currency=eur&expected_price=234"
+    },
+    {
+      "origin": "ALC",
       "destination": "TBS",
       "price": 238,
       "airline": "U2",
@@ -4753,28 +4775,6 @@
       "days": 6,
       "transfers": 1,
       "link": "https://www.aviasales.com/search/ALC1502TBS21021?t=U218026856001802787600001520ALCGVATBS18031899001803288300001820TBSSAWCPHALC_44559ef82da83663609ac09e9649e47d_21344&search_date=15122026&expected_price_uuid=01a2792f-a3e8-8030-6b53-fa1dce5501d4&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=KpR2jtfgDsE4UsWfU2-BNg&expected_price_source=share&expected_price_currency=eur&expected_price=238"
-    },
-    {
-      "origin": "ALC",
-      "destination": "HAJ",
-      "price": 242,
-      "airline": "EW",
-      "departure": "2026-12-20",
-      "return": "2027-01-01",
-      "days": 12,
-      "transfers": 0,
-      "link": "https://www.aviasales.com/search/ALC2012HAJ01011?t=EW17977566001797767100000175ALCHAJ17987874001798878900001525HAJAGPMADALC_17f9f6ecb5b82ea1439ed59dfa368fff_21495&search_date=18122026&expected_price_uuid=01a2896e-f4f8-8030-65d2-38cd866354c5&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=i03HzpGS3rvDj_HZxlHn3w&expected_price_source=share&expected_price_currency=eur&expected_price=242"
-    },
-    {
-      "origin": "ALC",
-      "destination": "HAJ",
-      "price": 244,
-      "airline": "EW",
-      "departure": "2026-12-20",
-      "return": "2027-01-02",
-      "days": 13,
-      "transfers": 0,
-      "link": "https://www.aviasales.com/search/ALC2012HAJ02011?t=EW17977566001797767100000175ALCHAJ17988654001798963800001640HAJPMIMADALC_8925a5d023356520a06b2b14ad9c22c0_21640&search_date=18122026&expected_price_uuid=01a2896f-ec7f-8031-26de-d880856cebec&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qMpu27NaMP9WE_OXDwfoGA&expected_price_source=share&expected_price_currency=eur&expected_price=244"
     },
     {
       "origin": "ALC",
@@ -4808,6 +4808,17 @@
       "days": 22,
       "transfers": 0,
       "link": "https://www.aviasales.com/search/ALC2412IST15011?t=PC17981151001798135800000225ALCSAW18000363001800104700001260SAWSOFALC_cd59294600e7655570de6b467c463559_21965&search_date=17122026&expected_price_uuid=01a2851c-8483-8031-25b3-e1ea99ec9846&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rJaouov_j7jNAob_YuBDCg&expected_price_source=share&expected_price_currency=eur&expected_price=246"
+    },
+    {
+      "origin": "ALC",
+      "destination": "TTU",
+      "price": 246,
+      "airline": "FR",
+      "departure": "2026-12-20",
+      "return": "2027-01-02",
+      "days": 13,
+      "transfers": 2,
+      "link": "https://www.aviasales.com/search/ALC2012TTU02011?t=FR17978019001797862800001075ALCPIKAGPTTU17988957001798903500000070TTUALC_3924fad0d025794807f4346fef4af2ba_21889&search_date=18122026&expected_price_uuid=01a28814-973e-8040-6758-05255dd6b746&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9ZEWWT69B6K-aPg64MqwjQ&expected_price_source=share&expected_price_currency=eur&expected_price=246"
     },
     {
       "origin": "RMU",
@@ -4910,17 +4921,6 @@
     },
     {
       "origin": "ALC",
-      "destination": "GDN",
-      "price": 273,
-      "airline": "W4",
-      "departure": "2026-12-20",
-      "return": "2026-12-27",
-      "days": 7,
-      "transfers": 1,
-      "link": "https://www.aviasales.com/search/ALC2012GDN27121?t=W917978046001797897900001555ALCMXPGDN17983521001798488600002275GDNLTNALC_bbaea6478091af25708613d04378bc71_24410&search_date=17122026&expected_price_uuid=01a2853e-e109-8030-2c0f-2b8e953dd9b3&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MoBdBUfiXb6OspB7UeAlsw&expected_price_source=share&expected_price_currency=eur&expected_price=273"
-    },
-    {
-      "origin": "ALC",
       "destination": "TBS",
       "price": 274,
       "airline": "W4",
@@ -4929,17 +4929,6 @@
       "days": 7,
       "transfers": 1,
       "link": "https://www.aviasales.com/search/ALC2602TBS05031?t=U218036567001803826500002650ALCMXPTBS18042285001804320600001715TBSSAWBCNALC_7537e656a6b4257416f2aed4824e6a28_24516&search_date=17122026&expected_price_uuid=01a285c0-9fa8-8030-6c08-b6cd8f260d06&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IDt6mULCfv7zpAfp2Wuttw&expected_price_source=share&expected_price_currency=eur&expected_price=274"
-    },
-    {
-      "origin": "ALC",
-      "destination": "ORN",
-      "price": 277,
-      "airline": "VY",
-      "departure": "2026-12-20",
-      "return": "2027-01-05",
-      "days": 16,
-      "transfers": 0,
-      "link": "https://www.aviasales.com/search/ALC2012ORN05011?t=VY17977482001797751500000055ALCORN17991369001799140500000060ORNALC_654b64d4423b8c95143a167528ea03fa_24777&search_date=14122026&expected_price_uuid=01a27635-36b4-8040-29e0-7eedf294ff21&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wwnYK_WoWRKv1i58qm4joA&expected_price_source=share&expected_price_currency=eur&expected_price=277"
     },
     {
       "origin": "ALC",
@@ -4964,6 +4953,17 @@
       "link": "https://www.aviasales.com/search/ALC2412ALG30121?t=IB17981418001798293600002530ALCBCNMADALG17986224001798626300000065ALGALC_e7f1a567901876927e299a199e2e4734_25915&search_date=16122026&expected_price_uuid=01a27f7b-918d-8040-acf3-008c9e88a1ff&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vHyv9qJLnUFtb4soaNDNUQ&expected_price_source=share&expected_price_currency=eur&expected_price=290"
     },
     {
+      "origin": "ALC",
+      "destination": "BER",
+      "price": 291,
+      "airline": "FR",
+      "departure": "2026-12-20",
+      "return": "2026-12-26",
+      "days": 6,
+      "transfers": 0,
+      "link": "https://www.aviasales.com/search/ALC2012BER26121?t=FR17977860001797797100000185ALCBER17983113001798356000000745BERMXPBCNALC_df467ecb7af2ce5cdcda1521f06a69ea_25821&search_date=18122026&expected_price_uuid=01a28b8c-3cce-8031-6840-eaf91570ae59&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=748dlrM4ZJORnLT8L3MtKw&expected_price_source=share&expected_price_currency=eur&expected_price=291"
+    },
+    {
       "origin": "RMU",
       "destination": "MUC",
       "price": 293,
@@ -4984,17 +4984,6 @@
       "days": 10,
       "transfers": 2,
       "link": "https://www.aviasales.com/search/ALC2612TCI05011?t=UX17982885001798320900000600ALCMADBIOTFN17991795001799253300001170TFNAGPBIOALC_d9a62928fff0a243c4294dc2075d069b_26369&search_date=15122026&expected_price_uuid=01a27afc-6df5-8031-60d0-c12078d32061&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=iMKX3H-nMUlnxUXlWicaqA&expected_price_source=share&expected_price_currency=eur&expected_price=295"
-    },
-    {
-      "origin": "ALC",
-      "destination": "HAJ",
-      "price": 305,
-      "airline": "EW",
-      "departure": "2026-12-20",
-      "return": "2026-12-30",
-      "days": 10,
-      "transfers": 0,
-      "link": "https://www.aviasales.com/search/ALC2012HAJ30121?t=PC17977566001797767100000175ALCHAJ17986452001798716000001180HAJSAWALC_dfd59607a613a65596d450ea4d1bc557_27015&search_date=18122026&expected_price_uuid=01a2896b-e0c1-8030-64c8-370dc3d182e5&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ibOkt4rP3r0ri7enk4nM1w&expected_price_source=share&expected_price_currency=eur&expected_price=305"
     },
     {
       "origin": "ALC",
@@ -5119,17 +5108,6 @@
     },
     {
       "origin": "ALC",
-      "destination": "LED",
-      "price": 317,
-      "airline": "SK",
-      "departure": "2027-02-11",
-      "return": "2027-02-17",
-      "days": 6,
-      "transfers": 2,
-      "link": "https://www.aviasales.com/search/ALC1102LED17021?t=PC18023520001802487300002135ALCARNSAWLED18028509001802949600001765LEDDMEVKOSAWALC_be7fb6b72bffb7550d0809bb0668e70b_28143&search_date=19122026&expected_price_uuid=01a28bc7-6b65-8030-ebf6-30d4c4d1f9ce&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=X6Ca17FGAA45bC6JWjDmxw&expected_price_source=share&expected_price_currency=eur&expected_price=317"
-    },
-    {
-      "origin": "ALC",
       "destination": "RBA",
       "price": 318,
       "airline": "W9",
@@ -5240,17 +5218,6 @@
     },
     {
       "origin": "ALC",
-      "destination": "LED",
-      "price": 329,
-      "airline": "D8",
-      "departure": "2027-02-18",
-      "return": "2027-02-24",
-      "days": 6,
-      "transfers": 2,
-      "link": "https://www.aviasales.com/search/ALC1802LED24021?t=D818029607001803092100002070ALCARNSAWLED18034362001803468000000650LEDSAWALC_4ca1189d567c34e15950be01a225f020_29198&search_date=19122026&expected_price_uuid=01a28d8c-308a-8030-ada7-0e39451627f9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Fc6U4LbWzeIMjZgS8xGP9w&expected_price_source=share&expected_price_currency=eur&expected_price=329"
-    },
-    {
-      "origin": "ALC",
       "destination": "MOW",
       "price": 330,
       "airline": "PC",
@@ -5259,6 +5226,28 @@
       "days": 22,
       "transfers": 1,
       "link": "https://www.aviasales.com/search/ALC2912MOW20011?t=DP17985471001798667100001880ALCSAWISTVKO18004182001800516600001760VKOADBBCNALC_1595ff1d996be0d1fda99b1e66c4f810_29475&search_date=15122026&expected_price_uuid=01a27b4c-d9e2-8031-6ee1-7d408b7c0f9f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NHIkNzNbE8wzUjcSTJbbAQ&expected_price_source=share&expected_price_currency=eur&expected_price=330"
+    },
+    {
+      "origin": "ALC",
+      "destination": "LED",
+      "price": 330,
+      "airline": "HV",
+      "departure": "2027-02-02",
+      "return": "2027-02-09",
+      "days": 7,
+      "transfers": 2,
+      "link": "https://www.aviasales.com/search/ALC0202LED09021?t=VF18015939001801709700001810ALCNRNDUSSAWLED18021468001802280000002340LEDSAWAMSALC_f8ffc86b46812f45f70741a191324e80_29364&search_date=20122026&expected_price_uuid=01a2932c-47ba-8031-6efe-fd061fd8c109&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4J1yFHJQTHzKJFhB3ciscg&expected_price_source=share&expected_price_currency=eur&expected_price=330"
+    },
+    {
+      "origin": "ALC",
+      "destination": "LED",
+      "price": 330,
+      "airline": "D8",
+      "departure": "2027-02-18",
+      "return": "2027-02-24",
+      "days": 6,
+      "transfers": 2,
+      "link": "https://www.aviasales.com/search/ALC1802LED24021?t=VF18029607001803092100002070ALCARNSAWLED18034428001803576000002340LEDSAWAMSALC_6a68866ecd500301969a1e68e3913efc_29400&search_date=20122026&expected_price_uuid=01a2932d-47fc-8030-2147-2c96398fbaac&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YAVzvrhajInPYL4_Oe-R5w&expected_price_source=share&expected_price_currency=eur&expected_price=330"
     },
     {
       "origin": "RMU",
@@ -5284,14 +5273,14 @@
     },
     {
       "origin": "ALC",
-      "destination": "EVN",
+      "destination": "LED",
       "price": 336,
-      "airline": "W4",
-      "departure": "2026-12-20",
-      "return": "2027-01-10",
-      "days": 21,
-      "transfers": 1,
-      "link": "https://www.aviasales.com/search/ALC2012EVN10011?t=W617977821001797858600001095ALCFCOEVN17995590001799676300002135EVNPRGALC_5cd0c04617d1fae1b3feb86c972a6a04_30124&search_date=13122026&expected_price_uuid=01a26eaf-94d1-8031-6c6c-e265a2cabb14&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Qfe9jTJElpnIaOfuRY9wsQ&expected_price_source=share&expected_price_currency=eur&expected_price=336"
+      "airline": "SK",
+      "departure": "2027-02-11",
+      "return": "2027-02-17",
+      "days": 6,
+      "transfers": 2,
+      "link": "https://www.aviasales.com/search/ALC1102LED17021?t=SK18023520001802487300002135ALCARNSAWLED18028314001802863200000650LEDSAWALC_51bbb6913ad65bbacc13d170bd19a127_29964&search_date=20122026&expected_price_uuid=01a2932a-5b8b-8030-a877-17f7f8fe5859&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PcNEjdre_hqqKeU2m8FQAA&expected_price_source=share&expected_price_currency=eur&expected_price=336"
     },
     {
       "origin": "ALC",
@@ -5314,17 +5303,6 @@
       "days": 20,
       "transfers": 2,
       "link": "https://www.aviasales.com/search/ALC0802MOW28021?t=PC18021108001802225100001785ALCBIOSAWVKO18038355001803900000001195VKOSAWALC_daea3de599e35b856b12d8ccab1688ec_30879&search_date=17122026&expected_price_uuid=01a2817d-4a40-8030-2b66-7ecded994dd0&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PvlFAaUQh4kOM94LLDvgpQ&expected_price_source=share&expected_price_currency=eur&expected_price=343"
-    },
-    {
-      "origin": "ALC",
-      "destination": "OUD",
-      "price": 345,
-      "airline": "UX",
-      "departure": "2026-12-20",
-      "return": "2027-01-03",
-      "days": 14,
-      "transfers": 3,
-      "link": "https://www.aviasales.com/search/ALC2012OUD03011?t=AT17977701001797840000001225ALCMADBCNTNGOUD17989575001798974600000225OUDCMNALC_bf80b12632b3e6643852ce48fdade508_30594&search_date=19122026&expected_price_uuid=01a28d5a-be19-8040-2ea6-36995eb4dbe3&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6q6hlXLrDFiSVgROhJ6atQ&expected_price_source=share&expected_price_currency=eur&expected_price=345"
     },
     {
       "origin": "ALC",
@@ -5358,6 +5336,17 @@
       "days": 17,
       "transfers": 1,
       "link": "https://www.aviasales.com/search/ALC2912MOW15011?t=DP17985471001798667100001880ALCSAWISTVKO17999730001800012000000770SVOISTSAWALC_f014c526ef828eaac8fa0a8c5f702cf8_31461&search_date=19122026&expected_price_uuid=01a28f04-35d1-8030-ada1-b557f394a30e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xLA3bVOOQgHuFrkIoXQ57A&expected_price_source=share&expected_price_currency=eur&expected_price=354"
+    },
+    {
+      "origin": "ALC",
+      "destination": "HAJ",
+      "price": 355,
+      "airline": "LH",
+      "departure": "2026-12-20",
+      "return": "2027-01-01",
+      "days": 12,
+      "transfers": 1,
+      "link": "https://www.aviasales.com/search/ALC2012HAJ01011?t=LH17977767001797842100001090ALCMUCHAJ17988162001798879200001050HAJZRHALC_64675402bdc662bede152854cbafbe1a_31534&search_date=18122026&expected_price_uuid=01a2896e-f4f8-8030-65d2-38cd866354c5&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=Qpvt8eBOh7ia3i3f9tJLRg&expected_price_source=share&expected_price_currency=eur&expected_price=355"
     },
     {
       "origin": "ALC",
@@ -5416,28 +5405,6 @@
     },
     {
       "origin": "ALC",
-      "destination": "MOW",
-      "price": 365,
-      "airline": "PC",
-      "departure": "2026-12-28",
-      "return": "2027-01-11",
-      "days": 14,
-      "transfers": 1,
-      "link": "https://www.aviasales.com/search/ALC2812MOW11011?t=DP17984607001798574400001775ALCSAWISTVKO17996700001799752800001500SVOAYTSAWALC_6c000367fac762d0f3477034d1f89bd3_32305&search_date=16122026&expected_price_uuid=01a27dcd-948e-8030-6aec-8c9b8942fb2d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0nRfDXGX_CQomfnF7mH0Fw&expected_price_source=share&expected_price_currency=eur&expected_price=365"
-    },
-    {
-      "origin": "ALC",
-      "destination": "NDR",
-      "price": 365,
-      "airline": "UX",
-      "departure": "2026-12-20",
-      "return": "2027-02-07",
-      "days": 49,
-      "transfers": 1,
-      "link": "https://www.aviasales.com/search/ALC2012NDR07021?t=FR17977572001797820500001115ALCPMINDR18020034001802071200001070NDRBCNALC_5153e8f1f48a2c5e4d42515c845e9365_32439&search_date=19122026&expected_price_uuid=01a28d57-53dd-8040-a133-39d1dc1a1aca&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZLxg6dTOhmQ7CZhh9Oh4xw&expected_price_source=share&expected_price_currency=eur&expected_price=365"
-    },
-    {
-      "origin": "ALC",
       "destination": "LED",
       "price": 366,
       "airline": "U2",
@@ -5457,6 +5424,17 @@
       "days": 7,
       "transfers": 1,
       "link": "https://www.aviasales.com/search/RMU0301MUC10011?t=VY17990028001799053200000840RMUBCNMUC17996151001799691300001270MUCBCNRMU_f751b66cd8b243267cd6ec3a8de56719_32669&search_date=15122026&expected_price_uuid=01a27baf-00f3-8030-2a44-7f38e5c1f542&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=iEYMEGDM2Z-Jcb1EEyfOig&expected_price_source=share&expected_price_currency=eur&expected_price=366"
+    },
+    {
+      "origin": "ALC",
+      "destination": "OUD",
+      "price": 372,
+      "airline": "UX",
+      "departure": "2026-12-20",
+      "return": "2027-01-03",
+      "days": 14,
+      "transfers": 3,
+      "link": "https://www.aviasales.com/search/ALC2012OUD03011?t=AT17977995001797895500001660ALCMADBIOCMNOUD17989575001798974600000225OUDCMNALC_bd7852ff5068d0c7e116477465d77a94_33047&search_date=19122026&expected_price_uuid=01a28d5a-be19-8040-2ea6-36995eb4dbe3&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0Tenx-h5V9Gvdby_Ql-jcA&expected_price_source=share&expected_price_currency=eur&expected_price=372"
     },
     {
       "origin": "ALC",
@@ -5768,6 +5746,17 @@
     },
     {
       "origin": "ALC",
+      "destination": "RAK",
+      "price": 440,
+      "airline": "FR",
+      "departure": "2026-12-20",
+      "return": "2026-12-20",
+      "days": 0,
+      "transfers": 0,
+      "link": "https://www.aviasales.com/search/ALC2012RAK20121?t=FR17977740001797777300000115ALCRAK17978034001797849900000715RAKOPOALC_111874707c98fa67e8c16fd52521ec0f_39009&search_date=18122026&expected_price_uuid=01a288af-9b0e-8040-6d07-9304fb5cc545&static_fare_key=TY%7CP0%7CH0%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=6qAQbnpjUaozg7eBaAE3ZQ&expected_price_source=share&expected_price_currency=eur&expected_price=440"
+    },
+    {
+      "origin": "ALC",
       "destination": "SHJ",
       "price": 449,
       "airline": "EC",
@@ -5853,6 +5842,17 @@
       "days": 21,
       "transfers": 3,
       "link": "https://www.aviasales.com/search/ALC2112MOW11011?t=U617978871001797985500001520ALCBEGSKPSAWISTVKO17996616001799752800001640DMEISTSAWALC_084744a82aa3ade83909bf1458a13387_41755&search_date=14122026&expected_price_uuid=01a2749e-bbf0-8030-a00b-737c2c6e0354&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GTH6xD7QyNQNzce7cvayAw&expected_price_source=share&expected_price_currency=eur&expected_price=467"
+    },
+    {
+      "origin": "ALC",
+      "destination": "MOW",
+      "price": 478,
+      "airline": "VY",
+      "departure": "2026-12-23",
+      "return": "2027-01-11",
+      "days": 19,
+      "transfers": 2,
+      "link": "https://www.aviasales.com/search/ALC2312MOW11011?t=DP17980113001798158300002330ALCBIOSAWISTVKO17996508001799752800001820VKOAYTSAWALC_0e0679fa18e0f257ef56b6f7fd39ef49_42590&search_date=20122026&expected_price_uuid=01a29319-e480-8031-2732-ad0ccab21362&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=21PJm__nkVOg5Z18E6y9Mw&expected_price_source=share&expected_price_currency=eur&expected_price=478"
     },
     {
       "origin": "ALC",
@@ -5988,6 +5988,17 @@
     },
     {
       "origin": "ALC",
+      "destination": "HAJ",
+      "price": 575,
+      "airline": "LH",
+      "departure": "2026-12-20",
+      "return": "2026-12-30",
+      "days": 10,
+      "transfers": 1,
+      "link": "https://www.aviasales.com/search/ALC2012HAJ30121?t=LH17977767001797842100001090ALCMUCHAJ17986611001798706400000755HAJZRHALC_1ba65414295be8550ef60b9bc478e3d5_51004&search_date=18122026&expected_price_uuid=01a2896b-e0c1-8030-64c8-370dc3d182e5&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=KVdih_JEru6lhbqvHV5U7w&expected_price_source=share&expected_price_currency=eur&expected_price=575"
+    },
+    {
+      "origin": "ALC",
       "destination": "LED",
       "price": 586,
       "airline": "PC",
@@ -6032,6 +6043,17 @@
     },
     {
       "origin": "ALC",
+      "destination": "NDR",
+      "price": 620,
+      "airline": "VY",
+      "departure": "2026-12-20",
+      "return": "2027-02-07",
+      "days": 49,
+      "transfers": 1,
+      "link": "https://www.aviasales.com/search/ALC2012NDR07021?t=3O17977845001797820500000660ALCPMINDR18019833001802017200000505NDRMADALC_90b2d056d07ddfcc0741e971b54e96cd_55075&search_date=19122026&expected_price_uuid=01a28d57-53dd-8040-a133-39d1dc1a1aca&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=q12czL7-L0izDNzuxFBumg&expected_price_source=share&expected_price_currency=eur&expected_price=620"
+    },
+    {
+      "origin": "ALC",
       "destination": "CMB",
       "price": 624,
       "airline": "VY",
@@ -6040,6 +6062,17 @@
       "days": 21,
       "transfers": 3,
       "link": "https://www.aviasales.com/search/ALC0902CMB02031?t=PC18021891001802411400003435ALCBCNSAWDOHCMB18040035001804072800001425CMBAUHSAWALC_b82e39ffe4daa33ac12cd6374b8a3340_55243&search_date=18122026&expected_price_uuid=01a28b70-0bdc-8031-2553-d056ac1cb027&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3gb5v3EjdGI2vTrFs7zyCA&expected_price_source=share&expected_price_currency=eur&expected_price=624"
+    },
+    {
+      "origin": "ALC",
+      "destination": "ORN",
+      "price": 637,
+      "airline": "TB",
+      "departure": "2026-12-20",
+      "return": "2027-01-05",
+      "days": 16,
+      "transfers": 1,
+      "link": "https://www.aviasales.com/search/ALC2012ORN05011?t=TB17977935001797881400001465ALCBRUORN17991288001799154000000420ORNALGALC_adf03bb1066fd9da751043e00390ff36_57002&search_date=14122026&expected_price_uuid=01a27635-36b4-8040-29e0-7eedf294ff21&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Bl6yA1EERYhAS82_1Mn-zg&expected_price_source=share&expected_price_currency=eur&expected_price=637"
     },
     {
       "origin": "ALC",
@@ -6142,17 +6175,6 @@
     },
     {
       "origin": "ALC",
-      "destination": "NHA",
-      "price": 741,
-      "airline": "VY",
-      "departure": "2027-02-28",
-      "return": "2027-03-07",
-      "days": 7,
-      "transfers": 3,
-      "link": "https://www.aviasales.com/search/ALC2802NHA07031?t=MU18037977001803914700001590ALCBCNPVGHANCXR18044379001804545900002160CXRSGNPVGLGWALC_704bb7f05cbddcaa5ee974e5b2609197_66331&search_date=13122026&expected_price_uuid=01a26e9a-83ff-8030-eeb4-85aaa45ca83c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=J_B5cNAaKhMbAle_gwkuRA&expected_price_source=share&expected_price_currency=eur&expected_price=741"
-    },
-    {
-      "origin": "ALC",
       "destination": "HKT",
       "price": 744,
       "airline": "FR",
@@ -6194,6 +6216,17 @@
       "days": 7,
       "transfers": 2,
       "link": "https://www.aviasales.com/search/ALC2102HKT28021?t=TR18032160001803331200001560ALCFCOPEKHKT18038460001803931800001790HKTSINATHKTWALC_1e895c476f5253842e107d98ea1d0d42_68206&search_date=18122026&expected_price_uuid=01a28aba-6240-8030-2267-085bcbd52ae9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dxWGkp-CvAUCyiI5rVO8jw&expected_price_source=share&expected_price_currency=eur&expected_price=771"
+    },
+    {
+      "origin": "ALC",
+      "destination": "MNL",
+      "price": 780,
+      "airline": "FR",
+      "departure": "2027-02-20",
+      "return": "2027-03-07",
+      "days": 15,
+      "transfers": 3,
+      "link": "https://www.aviasales.com/search/ALC2002MNL07031?t=D718031536001803335100002605ALCNRNDUSSAWKULMNL18044607001804551600001935MNLKULMCTAMSALC_02544b2043a2b92d2c2cf8373ad67779_69519&search_date=20122026&expected_price_uuid=01a292cc-97b8-8031-65f6-699061271e54&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Lu7wstzJkcvjmgbVG_SO-Q&expected_price_source=share&expected_price_currency=eur&expected_price=780"
     },
     {
       "origin": "ALC",
